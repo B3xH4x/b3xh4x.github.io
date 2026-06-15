@@ -4,6 +4,15 @@ window.onload = function() {
     document.getElementById("run").addEventListener("click", convertHardwareAddresses);
 }
 
+window.onload = function() {
+    document.getElementById("reset").addEventListener("click", clearTextAreas);
+}
+
+function clearTextAreas(){
+    document.getElementById("stdout").value = "";
+    document.getElementById("stdin").value = "";
+}
+
 function convertHardwareAddresses(){
     var stdin = document.getElementById("stdin");
     var lines = stdin.value

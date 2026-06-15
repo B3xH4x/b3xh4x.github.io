@@ -7,8 +7,31 @@ textarea {
   overflow-y:scroll;
 }
 
-textarea {
+.flex-nav{
+  display: flex;
+  flex-direction: row;
+}
+
+.flex-stack {
+  display: flex;
+  flex-direction: column;
+  min-height: 450px;
+}
+
+.textarea-container {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+}
+
+.textarea-container textarea {
+  flex: 1;
+  height: 150px;
   padding: 10px;
+  box-sizing: border-box;
+}
+
+textarea {
   max-width: 100%;
   line-height: 1.5;
   border-radius: 5px;
@@ -21,4 +44,14 @@ label {
   margin-bottom: 10px;
 }
 
+input {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-right: 10px;
+}
+
+#run, #reset {
+  width: 60px;
+}
 
