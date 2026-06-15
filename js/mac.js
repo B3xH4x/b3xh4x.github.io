@@ -2,9 +2,6 @@
 //Wait untile the DOM is flly loaded to query and modify elements by their ID.
 window.onload = function() {
     document.getElementById("run").addEventListener("click", convertHardwareAddresses);
-}
-
-window.onload = function() {
     document.getElementById("reset").addEventListener("click", clearTextAreas);
 }
 
